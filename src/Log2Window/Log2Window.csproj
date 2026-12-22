@@ -17,7 +17,7 @@
     <PackageReference Include="CsvHelper" Version="2.16.3" />
     <PackageReference Include="System.Resources.Extensions" Version="6.0.0" />
     <PackageReference Include="ICSharpCode.TextEditor" Version="3.2.1.6466" />
-    <PackageReference Include="log4net" Version="2.0.10" />
+    <PackageReference Include="log4net" Version="3.6.0" />
     <PackageReference Include="RichTextBoxLinks" Version="1.0.0" />
     <PackageReference Include="System.Text.Json" Version="10.0.16" />
   </ItemGroup>
